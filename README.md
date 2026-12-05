@@ -3,7 +3,7 @@
 **Author:** Satkynova Aidana  **Group:** SCA-25A  **College:** IT Business College
 **Project:** Text Analyzer (string processing in Java)
 
-- 📽 Presentation: _[paste link here]_
+- 📽 Presentation: _[https://canva.link/vdnu58atov2rxbt]_
 - 🎥 Video demo (20 min): _[paste link here]_
 
 ## Overview
