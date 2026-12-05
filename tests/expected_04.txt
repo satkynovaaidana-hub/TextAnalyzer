@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Total words: 19
+Unique words: 18
+Average word length: 4.63
+Sentences: 3
+Longest word: irrational
+Shortest word: to
+Longest sentence (words): 8
+Average sentence length (words): 6.33
+
+--- Readability ---
+Total syllables: 27
+Flesch Reading Ease: 80.19 (Easy)
+Flesch-Kincaid Grade Level: 3.65
+
+--- Lexical diversity ---
+TTR: 94.74%
+Top keywords (stop words removed): 1.2.3 (1), 2.5 (1), 3.14159 (1), 3.75 (1), dollars (1)
+Repeated 2-grams: none
+Repeated 3-grams: none
+
+--- Sentiment ---
+Positive words: 0
+Negative words: 0
+Negations applied: 0
+Score: 0
+Overall: Neutral

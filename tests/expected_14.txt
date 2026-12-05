@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Total words: 9
+Unique words: 7
+Average word length: 4.89
+Sentences: 3
+Longest word: without
+Shortest word: end
+Longest sentence (words): 6
+Average sentence length (words): 3.00
+
+--- Readability ---
+Total syllables: 11
+Flesch Reading Ease: 100.39 (Very easy)
+Flesch-Kincaid Grade Level: 0.00
+
+--- Lexical diversity ---
+TTR: 77.78%
+Top keywords (stop words removed): line (3), end (1), first (1), fourth (1), second (1)
+Repeated 2-grams: none
+Repeated 3-grams: none
+
+--- Sentiment ---
+Positive words: 0
+Negative words: 0
+Negations applied: 0
+Score: 0
+Overall: Neutral

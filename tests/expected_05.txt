@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Total words: 13
+Unique words: 12
+Average word length: 3.38
+Sentences: 3
+Longest word: maybe
+Shortest word: i
+Longest sentence (words): 8
+Average sentence length (words): 4.33
+
+--- Readability ---
+Total syllables: 13
+Flesch Reading Ease: 117.84 (Very easy)
+Flesch-Kincaid Grade Level: -2.10
+
+--- Lexical diversity ---
+TTR: 92.31%
+Top keywords (stop words removed): ends (1), knows (1), maybe (1), sure (1), well (1)
+Repeated 2-grams: none
+Repeated 3-grams: none
+
+--- Sentiment ---
+Positive words: 0
+Negative words: 0
+Negations applied: 0
+Score: 0
+Overall: Neutral

@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Total words: 12
+Unique words: 12
+Average word length: 4.75
+Sentences: 1
+Longest word: punctuation
+Shortest word: no
+Longest sentence (words): 12
+Average sentence length (words): 12.00
+
+--- Readability ---
+Total syllables: 16
+Flesch Reading Ease: 81.86 (Easy)
+Flesch-Kincaid Grade Level: 4.82
+
+--- Lexical diversity ---
+TTR: 100.00%
+Top keywords (stop words removed): going (1), keeps (1), punctuation (1), stopping (1), text (1)
+Repeated 2-grams: none
+Repeated 3-grams: none
+
+--- Sentiment ---
+Positive words: 0
+Negative words: 0
+Negations applied: 0
+Score: 0
+Overall: Neutral

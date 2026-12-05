@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Total words: 1
+Unique words: 1
+Average word length: 5.00
+Sentences: 1
+Longest word: hello
+Shortest word: hello
+Longest sentence (words): 1
+Average sentence length (words): 1.00
+
+--- Readability ---
+Total syllables: 2
+Flesch Reading Ease: 36.62 (Difficult)
+Flesch-Kincaid Grade Level: 8.40
+
+--- Lexical diversity ---
+TTR: 100.00%
+Top keywords (stop words removed): hello (1)
+Repeated 2-grams: none
+Repeated 3-grams: none
+
+--- Sentiment ---
+Positive words: 0
+Negative words: 0
+Negations applied: 0
+Score: 0
+Overall: Neutral

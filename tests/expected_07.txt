@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Total words: 36
+Unique words: 26
+Average word length: 3.78
+Sentences: 6
+Longest word: comfortable
+Shortest word: i
+Longest sentence (words): 12
+Average sentence length (words): 6.00
+
+--- Readability ---
+Total syllables: 45
+Flesch Reading Ease: 95.00 (Very easy)
+Flesch-Kincaid Grade Level: 1.50
+
+--- Lexical diversity ---
+TTR: 72.22%
+Top keywords (stop words removed): bad (1), bed (1), clean (1), comfortable (1), food (1)
+Repeated 2-grams: none
+Repeated 3-grams: none
+
+--- Sentiment ---
+Positive words: 4
+Negative words: 3
+Negations applied: 6 (not happy, never rude, hardly bad, no problem, not clean, not comfortable)
+Score: 1
+Overall: Positive

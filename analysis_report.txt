@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Total words: 24
+Unique words: 17
+Average word length: 4.21
+Sentences: 3
+Longest word: reviewed
+Shortest word: dr
+Longest sentence (words): 11
+Average sentence length (words): 8.00
+
+--- Readability ---
+Total syllables: 31
+Flesch Reading Ease: 89.44 (Easy)
+Flesch-Kincaid Grade Level: 2.77
+
+--- Lexical diversity ---
+TTR: 70.83%
+Top keywords (stop words removed): clear (2), plan (2), 2.5 (1), budget (1), dr (1)
+Repeated 2-grams: none
+Repeated 3-grams: none
+
+--- Sentiment ---
+Positive words: 3
+Negative words: 0
+Negations applied: 1 (not worried)
+Score: 3
+Overall: Positive

@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Total words: 0
+Unique words: 0
+Average word length: 0.00
+Sentences: 0
+Longest word: none
+Shortest word: none
+Longest sentence (words): 0
+Average sentence length (words): 0.00
+
+--- Readability ---
+Total syllables: 0
+Flesch Reading Ease: 0.00 (n/a)
+Flesch-Kincaid Grade Level: 0.00
+
+--- Lexical diversity ---
+TTR: 0.00%
+Top keywords (stop words removed): none
+Repeated 2-grams: none
+Repeated 3-grams: none
+
+--- Sentiment ---
+Positive words: 0
+Negative words: 0
+Negations applied: 0
+Score: 0
+Overall: Neutral

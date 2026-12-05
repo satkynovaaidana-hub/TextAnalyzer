@@ -1,0 +1,3 @@
+First line.
+Second line without end
+Third line! Fourth?

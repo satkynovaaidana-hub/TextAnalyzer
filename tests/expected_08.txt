@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Total words: 27
+Unique words: 13
+Average word length: 3.70
+Sentences: 4
+Longest word: quick
+Shortest word: a
+Longest sentence (words): 9
+Average sentence length (words): 6.75
+
+--- Readability ---
+Total syllables: 30
+Flesch Reading Ease: 105.98 (Very easy)
+Flesch-Kincaid Grade Level: 0.15
+
+--- Lexical diversity ---
+TTR: 48.15%
+Top keywords (stop words removed): fox (6), brown (4), quick (4), dog (1), happy (1)
+Repeated 2-grams: brown fox (4), quick brown (3)
+Repeated 3-grams: quick brown fox (3)
+
+--- Sentiment ---
+Positive words: 5
+Negative words: 0
+Negations applied: 0
+Score: 5
+Overall: Positive

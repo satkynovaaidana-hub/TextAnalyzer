@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Total words: 14
+Unique words: 12
+Average word length: 4.93
+Sentences: 3
+Longest word: beautiful
+Shortest word: a
+Longest sentence (words): 5
+Average sentence length (words): 4.67
+
+--- Readability ---
+Total syllables: 24
+Flesch Reading Ease: 57.07 (Fairly difficult)
+Flesch-Kincaid Grade Level: 6.46
+
+--- Lexical diversity ---
+TTR: 85.71%
+Top keywords (stop words removed): apple (1), beautiful (1), education (1), make (1), pleasure (1)
+Repeated 2-grams: none
+Repeated 3-grams: none
+
+--- Sentiment ---
+Positive words: 1
+Negative words: 0
+Negations applied: 0
+Score: 1
+Overall: Positive

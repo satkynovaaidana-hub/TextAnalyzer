@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Total words: 9
+Unique words: 5
+Average word length: 2.78
+Sentences: 1
+Longest word: what
+Shortest word: it
+Longest sentence (words): 9
+Average sentence length (words): 9.00
+
+--- Readability ---
+Total syllables: 9
+Flesch Reading Ease: 113.10 (Very easy)
+Flesch-Kincaid Grade Level: -0.28
+
+--- Lexical diversity ---
+TTR: 55.56%
+Top keywords (stop words removed): none
+Repeated 2-grams: none
+Repeated 3-grams: none
+
+--- Sentiment ---
+Positive words: 0
+Negative words: 0
+Negations applied: 0
+Score: 0
+Overall: Neutral

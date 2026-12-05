@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Total words: 12
+Unique words: 9
+Average word length: 3.42
+Sentences: 6
+Longest word: believe
+Shortest word: i
+Longest sentence (words): 4
+Average sentence length (words): 2.00
+
+--- Readability ---
+Total syllables: 15
+Flesch Reading Ease: 99.06 (Very easy)
+Flesch-Kincaid Grade Level: -0.06
+
+--- Lexical diversity ---
+TTR: 75.00%
+Top keywords (stop words removed): believe (1), cannot (1), really (1), true (1), yes (1)
+Repeated 2-grams: none
+Repeated 3-grams: none
+
+--- Sentiment ---
+Positive words: 0
+Negative words: 0
+Negations applied: 0
+Score: 0
+Overall: Neutral

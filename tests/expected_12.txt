@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Total words: 54
+Unique words: 35
+Average word length: 4.02
+Sentences: 5
+Longest word: comfortable
+Shortest word: i
+Longest sentence (words): 15
+Average sentence length (words): 10.80
+
+--- Readability ---
+Total syllables: 70
+Flesch Reading Ease: 86.21 (Easy)
+Flesch-Kincaid Grade Level: 3.92
+
+--- Lexical diversity ---
+TTR: 64.81%
+Top keywords (stop words removed): laptop (2), battery (1), bought (1), call (1), clear (1)
+Repeated 2-grams: none
+Repeated 3-grams: none
+
+--- Sentiment ---
+Positive words: 7
+Negative words: 3
+Negations applied: 1 (not comfortable)
+Score: 4
+Overall: Positive

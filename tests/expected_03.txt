@@ -1,0 +1,27 @@
+=== TEXT ANALYSIS REPORT ===
+Total words: 27
+Unique words: 25
+Average word length: 4.33
+Sentences: 3
+Longest word: yesterday
+Shortest word: dr
+Longest sentence (words): 12
+Average sentence length (words): 9.00
+
+--- Readability ---
+Total syllables: 37
+Flesch Reading Ease: 81.77 (Easy)
+Flesch-Kincaid Grade Level: 4.09
+
+--- Lexical diversity ---
+TTR: 92.59%
+Top keywords (stop words removed): agreed (1), brown (1), budgets (1), discussed (1), dr (1)
+Repeated 2-grams: none
+Repeated 3-grams: none
+
+--- Sentiment ---
+Positive words: 0
+Negative words: 0
+Negations applied: 0
+Score: 0
+Overall: Neutral
