@@ -4,7 +4,7 @@
 **Project:** Text Analyzer (string processing in Java)
 
 - 📽 Presentation: _[https://canva.link/vdnu58atov2rxbt]_
-- 🎥 Video demo (20 min): _[paste link here]_
+- 🎥 Video demo (20 min): _[https://drive.google.com/file/d/16Lq6yF_CmGWQejdu99GA7Kbo4CbGTQ4R/view?usp=sharing]_
 
 ## Overview
 
